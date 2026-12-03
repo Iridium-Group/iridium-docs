@@ -19,7 +19,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "marked": "^18.2.1"
+    "marked": "^18.3.0"
   },
   "devDependencies": {
     "prettier": "^3.10.1"
